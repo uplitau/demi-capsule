@@ -1,7 +1,7 @@
 {
   "name": "demi-capsule",
   "displayName": "DEMI Capsule",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Keep a dated record of the stages of your work. Prepare a stage for registration in the DEMI Registry, continue a registered work from its code, or check a file against its record. The plugin only reads the public Registry. It cannot register, pay or change anything.",
   "author": {
     "name": "UplitAU Pty Ltd",
@@ -14,7 +14,7 @@
   "supportUrl": "https://demicapsule.com/safety",
   "privacyPolicyUrl": "https://demicapsule.com/privacy",
   "termsOfServiceUrl": "https://demicapsule.com/terms",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "provenance",
