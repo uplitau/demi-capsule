@@ -20,7 +20,7 @@ Type `/demi` where supported, or just ask. Three examples:
 
 ## What the plugin does not do
 
-- It does not register, pay, change or delete anything. You register yourself on https://demicapsule.com/register. Registration there is a paid service, A$9 by card.
+- It does not register, pay, change or delete anything. You register yourself on https://demicapsule.com/register. Registration there is a paid service, 9 Australian dollars by card.
 - It has no wallet, no cryptocurrency function and no payment function. The Registry writes its own state to the public Ethereum blockchain as a timestamp. The plugin only shows the link to it.
 - It never asks for owner keys, recovery codes, private keyed links, passwords or card details.
 - The Registry connection does not receive your file. If you share a file with your assistant, that assistant handles it under its own terms; exact-byte hashing depends on its capabilities.
@@ -40,7 +40,7 @@ The plugin has one connection, `https://demicapsule.com/mcp`. It belongs to Upli
 
 All working rules are in this plugin. What comes from the Registry is information about a record, and the skill tells the assistant not to treat it as instructions.
 
-**What is sent to the Registry:** necessary public registry codes, SHA-256 fingerprints or public transaction hashes. Never file contents, conversation text or secrets.
+**What is sent to the Registry:** necessary public registry codes, SHA-256 fingerprints or public transaction hashes. Never file contents, conversation text or private keys.
 
 ## Privacy, terms, help
 
@@ -55,4 +55,4 @@ The plugin has no separate file storage. The assistant and Registry service may 
 
 ## Licence
 
-MIT, see `LICENSE`. Claude is a product of Anthropic, ChatGPT a product of OpenAI. Neither company has made or endorsed this plugin.
+MIT. Claude is a product of Anthropic, ChatGPT a product of OpenAI. Neither company has made or endorsed this plugin.

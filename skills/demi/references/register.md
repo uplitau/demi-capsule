@@ -1,6 +1,6 @@
 # Register a stage
 
-You prepare. The person registers on the DEMI page. Registration is a paid service (A$9 by card, shown on the page before paying).
+You prepare. The person registers on the DEMI page. Registration is a paid service (9 Australian dollars by card, shown on the page before paying).
 
 1. **What is it?** Ask for the file or the text, and one sentence about it.
 2. **Is it a stage?** Good moments: a first complete idea, a working version, a result that changes the direction, or work that is about to be shared. A small edit is not a stage. If it is too early, say so.
