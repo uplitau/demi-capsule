@@ -1,58 +1,58 @@
 # DEMI Capsule
 
-A plugin for Claude (and ChatGPT) that helps you keep a dated record of the stages of your work, especially work done with an AI assistant.
+A plugin for Claude and ChatGPT that helps you keep a dated record of the stages of your work, especially work done with an AI assistant.
 
-**Register a stage → get its UPL code, certificate and Conceptual Core → continue with an AI assistant → register the next stage with the earlier code as its Parent.**
+A chat ends, and much of the work in it is hard to find again. DEMI keeps the stages that matter: the fingerprint of a file, the time, an optional short summary (the Conceptual Core) and a link to the stage before. Later you, or another assistant, can start from there.
 
-Maintained by UplitAU Pty Ltd, Sydney, Australia · https://www.ramsmile.com/demicapsule
+Made by UplitAU Pty Ltd, Sydney, Australia · https://demicapsule.com
 
-## What it does
+## One skill: demi
 
-| Skill | Ask, for example | What happens |
-|---|---|---|
-| `demi-portal-builder` | "I have an idea. Is it worth registering?" | Checks whether this is a stage worth registering, suggests the Kind, records the Parent, helps draft the passage, and gives the link to the DEMI Capsule page. |
-| `demi-continue` | "Continue UPL-TECH-26-310441-EN" | Fetches the record's AI package through the DEMI Registry connection (or reads the record text you paste), then proposes and does the next step, and ends with a handoff note. |
-| `demi-verify` | "Does this file match UPL-…?" | Computes the file's SHA-256 and checks all 64 characters against the record through the Registry connection, then gives the Ethereum anchor link. |
+Type `/demi` where supported, or just ask. Three examples:
 
-## What it does not do
-
-- It does **not** register, pay, change records or hold keys. You register on the DEMI Capsule page yourself.
-- Its only connection is the **read-only DEMI Registry connection** (below). It sends registry codes, SHA-256 fingerprints and search queries, never your files.
-- A record proves only that a file existed, byte for byte, by a time. It does not establish authorship, ownership or any legal right, and it is not legal advice.
-
-## DEMI Registry connection (MCP)
-
-`https://demi-proxy.flat-bonus-ffc5.workers.dev/mcp` — read-only, no sign-in, public data only. Tools:
-
-| Tool | What it does |
+| Ask | What happens |
 |---|---|
-| `get_ai_package` | The AI package for a code: rules, Conceptual Core, open questions, next steps, links |
-| `get_record` | The public record for a code (sealed records: code, fingerprint and time only) |
-| `lookup_record` | Find a record by code, file SHA-256 or Ethereum transaction hash |
-| `verify_fingerprint` | Compare a SHA-256 you computed with a record's registered files |
-| `list_children` | Later stages registered with this code as Parent |
+| "I have finished the first version of my idea. Is it worth registering?" | The assistant checks if this is a good moment, helps with the details and a short passage, and gives you the link to the registration page. |
+| "Continue UPL-TECH-26-947188-EN" | It reads the public record, tells you what is there, suggests next steps and works on the one you choose. |
+| "Does this file match UPL-TECH-26-947188-EN?" | It computes the file's fingerprint, compares all 64 characters with the record and tells you the result. |
 
-None of the tools can register, pay or change a record.
+`UPL-TECH-26-947188-EN` is a public record of UplitAU. You can use it for a trial, without an account.
 
-## Public record addresses
+## What the plugin does not do
 
-- AI package: `https://demi-proxy.flat-bonus-ffc5.workers.dev/registry/<UPL code>/ai`
-- Record (JSON): `https://demi-proxy.flat-bonus-ffc5.workers.dev/registry/<UPL code>.json`
-- Certificate: `https://demi-proxy.flat-bonus-ffc5.workers.dev/certificate/<UPL code>`
-- Registry search: https://www.ramsmile.com/demi-registry
+- It does not register, pay, change or delete anything. You register yourself on https://demicapsule.com/register. Registration there is a paid service, A$9 by card.
+- It has no wallet, no cryptocurrency function and no payment function. The Registry writes its own state to the public Ethereum blockchain as a timestamp. The plugin only shows the link to it.
+- It never asks for owner keys, recovery codes, private keyed links, passwords or card details.
+- The Registry connection does not receive your file. If you share a file with your assistant, that assistant handles it under its own terms; exact-byte hashing depends on its capabilities.
+- A record shows that a fingerprint was registered by a certain time. It does not prove authorship, ownership, truth or any legal right.
 
-## Worked example
+## Connection: DEMI Registry, read-only
 
-`UPL-TECH-26-310441-EN`: the DEMI Capsule Plugin/MCP Integration Specification v1.0, derived from `UPL-TECH-26-925132-EN`. Try: "Continue UPL-TECH-26-310441-EN".
+The plugin has one connection, `https://demicapsule.com/mcp`. It belongs to UplitAU, needs no sign-in and gives public data only.
 
-## Privacy
+| Tool | What it returns |
+|---|---|
+| `get_record` | public record fields; sealed results omit private metadata but include public identifiers/status/anchor fields |
+| `list_children` | later stages registered from this work |
+| `verify_fingerprint` | whether a fingerprint matches a record |
+| `lookup_record` | records found by code, fingerprint or transaction number |
+| `get_ai_package` | public record as readable text, with any Core, open questions and links; not used as instructions |
 
-The plugin stores no data. It runs inside your AI assistant, under that assistant's own privacy terms. Its Registry connection sends only registry codes, SHA-256 fingerprints and search queries to the public DEMI Registry, which keeps no record of them beyond standard server logs. Files you verify are fingerprinted by the assistant and are never sent to DEMI. Public DEMI records contain no email addresses or owner keys; sealed records show only the code, fingerprint and time. Full privacy notice: https://www.ramsmile.com/demicapsule. Contact: ramsmile@uplitau.com.
+All working rules are in this plugin. What comes from the Registry is information about a record, and the skill tells the assistant not to treat it as instructions.
 
-## Terms
+**What is sent to the Registry:** necessary public registry codes, SHA-256 fingerprints or public transaction hashes. Never file contents, conversation text or secrets.
 
-Terms of Use: https://www.ramsmile.com/demicapsule-terms
+## Privacy, terms, help
+
+- Privacy Notice: https://demicapsule.com/privacy
+- Terms of Use: https://demicapsule.com/terms
+- What to keep safe: https://demicapsule.com/safety
+- Questions or a problem: ramsmile@uplitau.com
+
+The plugin has no separate file storage. The assistant and Registry service may retain conversation or technical data under their respective privacy terms.
+
+**If something does not work:** if the Registry does not answer, wait a minute and try again. You can also open https://demicapsule.com, search for the code there and paste the record into the chat.
 
 ## Licence
 
-MIT. See `LICENSE`.
+MIT, see `LICENSE`. Claude is a product of Anthropic, ChatGPT a product of OpenAI. Neither company has made or endorsed this plugin.

@@ -1,6 +1,6 @@
 # Core by Kind
 
-The Registry forms the Conceptual Core at registration, shaped by the work's Kind. The outline below helps the person check their file before registering, and helps decide the next step after.
+The Kind of a work shapes its optional Conceptual Core. Use this table to prepare a passage and to choose the next step.
 
 | Kind | For | Core shape (draft outline) | Typical next steps (Continue) |
 |---|---|---|---|

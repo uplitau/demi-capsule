@@ -1,13 +1,20 @@
 {
   "name": "demi-capsule",
-  "version": "1.0.5",
-  "description": "Prepare a stage of your work for registration in the DEMI Registry, continue a registered work by its UPL code through a read-only Registry connection, and verify a file's fingerprint against its record. The person registers on the DEMI Capsule page; the plugin never registers, pays or holds keys.",
+  "displayName": "DEMI Capsule",
+  "version": "1.0.6",
+  "description": "Keep a dated record of the stages of your work. Prepare a stage for registration in the DEMI Registry, continue a registered work from its code, or check a file against its record. The plugin only reads the public Registry. It cannot register, pay or change anything.",
   "author": {
     "name": "UplitAU Pty Ltd",
     "email": "ramsmile@uplitau.com",
-    "url": "https://www.ramsmile.com/demicapsule"
+    "url": "https://demicapsule.com"
   },
-  "homepage": "https://www.ramsmile.com/demicapsule",
+  "homepage": "https://demicapsule.com",
+  "repository": "https://github.com/uplitau/demi-capsule",
+  "documentationUrl": "https://demicapsule.com",
+  "supportUrl": "https://demicapsule.com/safety",
+  "privacyPolicyUrl": "https://demicapsule.com/privacy",
+  "termsOfServiceUrl": "https://demicapsule.com/terms",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "provenance",
